@@ -63,21 +63,37 @@
 
   function rowsToProducts(rows) {
     if (!rows.length) return [];
+
     const headers = rows[0].map((header) => normalize(header).toLowerCase());
-    const index = (name) => headers.indexOf(name);
-    const required = ['id', 'category', 'name', 'desc', 'price'];
-    if (required.some((field) => index(field) === -1)) return [];
+    const index = (...names) => names.map((name) => headers.indexOf(name)).find((position) => position >= 0) ?? -1;
+    const cell = (row, ...names) => {
+      const position = index(...names);
+      return position >= 0 ? row[position] : '';
+    };
+
+    const required = [
+      index('id'),
+      index('categoria', 'category'),
+      index('nombre', 'name'),
+      index('descripcion', 'desc', 'description'),
+      index('precio', 'price')
+    ];
+
+    if (required.some((position) => position === -1)) {
+      console.warn('El Sheets/CSV no tiene las columnas requeridas. Usá: id, categoria, nombre, descripcion, precio, personas, imagen');
+      return [];
+    }
 
     return rows.slice(1).map((row) => ({
-      id: safeText(row[index('id')], 60),
-      category: safeText(row[index('category')], 60),
-      name: safeText(row[index('name')], 90),
-      desc: safeText(row[index('desc')], 240),
-      price: safePrice(row[index('price')]),
-      people: index('people') >= 0 ? safeText(row[index('people')], 80) : 'unidad',
-      img: index('img') >= 0 ? safeImg(row[index('img')]) : 'assets/img/hero-food.jpg',
-      fallback: index('fallback') >= 0 ? safeText(row[index('fallback')], 8) : '🍽',
-      featured: index('featured') >= 0 ? safeBool(row[index('featured')]) : false
+      id: safeText(cell(row, 'id'), 60),
+      category: safeText(cell(row, 'categoria', 'category'), 60),
+      name: safeText(cell(row, 'nombre', 'name'), 90),
+      desc: safeText(cell(row, 'descripcion', 'desc', 'description'), 240),
+      price: safePrice(cell(row, 'precio', 'price')),
+      people: safeText(cell(row, 'personas', 'people'), 80) || 'unidad',
+      img: safeImg(cell(row, 'imagen', 'img')),
+      fallback: safeText(cell(row, 'emoji', 'fallback'), 8) || '🍽',
+      featured: safeBool(cell(row, 'destacado', 'featured'))
     })).filter((product) => product.id && product.category && product.name && product.price >= 0);
   }
 
