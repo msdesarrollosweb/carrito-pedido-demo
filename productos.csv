@@ -1,0 +1,38 @@
+﻿id,category,name,desc,price,people,img,fallback,featured
+combo-20,Combos para eventos,Combo cumple 20 personas,"20 hamburguesas clásicas, 20 panes, papas y aderezos base. Pensado para reuniones chicas.",28500,20 personas,assets/img/combo-evento.jpg,🍔,SI
+combo-30,Combos para eventos,Combo cumple 30 personas,"30 hamburguesas, 30 panes, papas y aderezos. Una opción rendidora para cumpleaños familiares.",39500,30 personas,assets/img/combo-evento.jpg,🍔,SI
+combo-40,Combos para eventos,Combo Tu Evento Resuelto,"40 hamburguesas, 40 panes, papas, cheddar y aderezos. Ideal para resolver la comida principal.",52000,35 a 40 personas,assets/img/combo-mayorista.jpg,🎉,SI
+combo-panchos-24,Combos para eventos,Combo Panchos Kids,"24 super panchos con pan de viena, papas pay y aderezos. Los panchos se entregan listos para servir o calentar, no congelados.",24000,20 a 24 personas,assets/img/combo-panchos.jpg,🌭,SI
+combo-mixto-50,Combos para eventos,Combo Mixto 50 invitados,"25 hamburguesas, 25 panchos, papas, cheddar y aderezos. Para cumpleaños con chicos y adultos.",61000,45 a 50 personas,assets/img/combo-mayorista.jpg,🎉,SI
+combo-mayorista,Combos para eventos,Combo Mayorista para salón,"Paquete por volumen para colegios, clubes, salones y cumpleaños grandes.",78000,60 a 70 personas,assets/img/combo-mayorista.jpg,🎉,SI
+combo-pizzetas-30,Combos para eventos,Combo Pizzetas 30 unidades,Pizzetas listas para calentar y servir. Ideal para mesas de cumpleaños y reuniones.,22500,30 unidades,assets/img/pizza-muzza.jpg,🍕,SI
+combo-snack-kids,Combos para eventos,Combo Snack Kids,"Patitas de pollo, papas, bastones de muzzarella y aderezos para cumpleaños infantiles.",34000,25 a 30 personas,assets/img/nuggets.jpg,🍗,SI
+combo-full-80,Combos para eventos,Combo Full Evento 80 invitados,"Hamburguesas, panchos, pizzetas, papas, bebidas y aderezos. Pensado para eventos grandes.",98000,70 a 80 personas,assets/img/combo-mayorista.jpg,🎉,SI
+hamb-clasica,Hamburguesas,Hamburguesa clásica para evento,"Medallón, pan y aderezo. Se puede pedir por unidad o por cantidad.",1800,unidad,assets/img/hamb-clasica.jpg,🍔,
+hamb-doble,Hamburguesas,Hamburguesa doble cheddar,Doble medallón con cheddar. Opción más contundente para invitados grandes.,3200,unidad,assets/img/hamb-doble.jpg,🍔,
+hamb-veggie,Hamburguesas,Hamburguesa veggie,Opción vegetariana para sumar variedad al cumpleaños.,2600,unidad,assets/img/hamb-veggie.jpg,🥬,
+pack-medallones,Hamburguesas,Pack medallones para freezer,Medallones listos para cocinar. Opción práctica para preparar durante el evento.,18500,20 unidades,assets/img/hamb-clasica.jpg,🍔,
+pancho-simple,Panchos,Super pancho para eventos,Pancho largo con pan de viena. Ideal para cumpleaños infantiles. No es congelado.,1300,unidad,assets/img/pancho-simple.jpg,🌭,
+pancho-cheddar,Panchos,Pancho con cheddar,Super pancho con cheddar para sumar una opción especial. No es congelado.,1700,unidad,assets/img/pancho-cheddar.jpg,🌭,
+pack-panchos-24,Panchos,Pack 24 panchos para evento,Panchos listos para servir en cumpleaños. No son congelados.,21000,24 unidades,assets/img/combo-panchos.jpg,🌭,
+pack-panchos-50,Panchos,Pack 50 panchos para evento,"Paquete grande de panchos para cumpleaños, colegios o clubes. No son congelados.",42000,50 unidades,assets/img/combo-panchos.jpg,🌭,
+pizza-muzza,Pizzas y pizzetas,Pizza muzzarella,Pizza clásica para cortar y compartir en cumpleaños.,6800,8 porciones,assets/img/pizza-muzza.jpg,🍕,
+pizza-napo,Pizzas y pizzetas,Pizza napolitana,"Muzzarella, tomate y condimentos. Buena opción para adultos.",7600,8 porciones,assets/img/pizza-napo.jpg,🍕,
+pizza-jamon,Pizzas y pizzetas,Pizza jamón y morrones,Clásica para reuniones familiares y eventos.,8300,8 porciones,assets/img/pizza-jamon.jpg,🍕,
+pizzetas-pack,Pizzas y pizzetas,Pack de pizzetas,Pizzetas listas para calentar. Prácticas para mesas de cumpleaños.,14500,20 unidades,assets/img/pizza-muzza.jpg,🍕,
+emp-carne,Empanadas,Docena empanadas de carne,Empanadas para sumar variedad al pedido por mayor.,9800,12 unidades,assets/img/emp-carne.jpg,🥟,
+emp-jyq,Empanadas,Docena jamón y queso,Opción rendidora para chicos y adultos.,9800,12 unidades,assets/img/emp-jyq.jpg,🥟,
+papas,Snacks,Papas fritas / papas pay,Acompañamiento para hamburguesas y panchos.,3800,porción grande,assets/img/papas.jpg,🍟,
+nuggets,Snacks,Patitas de pollo,Opción muy elegida para cumpleaños infantiles.,4200,1/2 kg,assets/img/nuggets.jpg,🍗,
+bastones-muzza,Snacks,Bastones de muzzarella,Snack para sumar a la mesa o acompañar combos.,5200,porción,assets/img/bastones-muzza.jpg,🧀,
+gaseosa-cola,Bebidas,Gaseosa cola,Botella grande para acompañar el evento.,2800,"2,25 L",assets/img/gaseosa-cola.jpg,🥤,
+agua,Bebidas,Agua mineral,Agua sin gas para sumar al pedido.,1500,"1,5 L",assets/img/agua.jpg,💧,
+aderezo-clasico,Aderezos y extras,Pack aderezos clásicos,"Mayonesa, ketchup y mostaza en potes para mesa de cumpleaños.",1800,3 potes,assets/img/aderezo.jpg,🥫,
+aderezo-mayo,Aderezos y extras,Mayonesa extra,"Pote adicional para hamburguesas, panchos y papas.",900,pote,assets/img/aderezo.jpg,🥫,
+aderezo-ketchup,Aderezos y extras,Ketchup extra,Pote adicional para mesas grandes.,900,pote,assets/img/aderezo.jpg,🥫,
+aderezo-mostaza,Aderezos y extras,Mostaza extra,Pote adicional ideal para panchos.,900,pote,assets/img/aderezo.jpg,🥫,
+salsa-golf,Aderezos y extras,Salsa golf,"Aderezo especial para acompañar papas, hamburguesas y snacks.",1200,pote,assets/img/aderezo.jpg,🥫,
+barbacoa,Aderezos y extras,Salsa barbacoa,"Salsa especial para hamburguesas, papas y snacks.",1400,pote,assets/img/aderezo.jpg,🥫,
+alioli,Aderezos y extras,Alioli suave,"Aderezo cremoso para papas, hamburguesas y bastones de muzzarella.",1400,pote,assets/img/aderezo.jpg,🥫,
+chimichurri,Aderezos y extras,Chimichurri,Extra ideal para hamburguesas y sandwiches en eventos.,1300,pote,assets/img/aderezo.jpg,🥫,
+cheddar,Aderezos y extras,Cheddar extra,"Agregado ideal para hamburguesas, panchos y papas.",2800,porción,assets/img/cheddar.jpg,🧀,

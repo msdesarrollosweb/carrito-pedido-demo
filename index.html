@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Delicias de la tía | Comida para cumpleaños y eventos</title>
+  <meta name="description" content="Venta de comida para cumpleaños y eventos: combos por mayor, paquetes de hamburguesas, panchos, snacks, bebidas y aderezos. Armá tu pedido online y envialo por WhatsApp.">
+  <meta name="theme-color" content="#141414">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' https://docs.google.com https://*.googleusercontent.com; base-uri 'self'; form-action 'self'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests">
+  <link rel="stylesheet" href="styles.css">
+  <meta property="og:title" content="Delicias de la tía | Comida para cumpleaños y eventos">
+  <meta property="og:description" content="Combos, paquetes por mayor y comida para cumpleaños y eventos.">
+  <meta property="og:image" content="assets/img/hero-food.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a class="brand" href="#top" aria-label="Ir al inicio">
+        <span class="logo-mark" aria-hidden="true">🍔</span>
+        <span>
+          <strong class="brand-name">Delicias de la tía</strong>
+          <small class="brand-sub">Tu Evento RESUELTO • Cumpleaños • Por mayor</small>
+        </span>
+      </a>
+      <div class="nav-menu" aria-label="Secciones">
+        <a href="#promos">Promos</a>
+        <a href="#productos">Productos</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <button class="cart-top" type="button" data-cart-open aria-label="Abrir carrito">
+        🛒 <span>Carrito</span> <strong data-cart-count>0</strong>
+      </button>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" aria-label="Encabezado principal">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">🎉 Tu Evento RESUELTO</p>
+          <h1>Comida para cumpleaños y eventos, lista para encargar</h1>
+          <p>Vendemos combos por cantidad de personas, panchos, hamburguesas, pizzetas, snacks, bebidas y aderezos. Elegí, armá el carrito y consultá disponibilidad por WhatsApp.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#productos">Armar carrito</a>
+            <a class="btn btn-outline-light" href="#promos">Ver combos para eventos</a>
+          </div>
+        </div>
+        <div class="hero-card" aria-label="Promoción destacada">
+          <img src="assets/img/combo-evento.jpg" alt="Hamburguesas para evento" loading="eager" decoding="async" data-fallback="🍔">
+          <div>
+            <h2>Combo Tu Evento RESUELTO</h2>
+            <p>Para cumpleaños de 35 a 40 personas</p>
+            <strong>$52.000</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="urgency-banner" aria-label="Promoción con reserva anticipada">
+      <div class="container urgency-content">
+        <div>
+          <span>🔥 Fechas con alta demanda</span>
+          <h2>Reservá con anticipación para fines de semana y obtené descuentos al por mayor</h2>
+          <p>Ideal para cumpleaños infantiles, reuniones familiares, colegios, clubes y eventos empresariales.</p>
+        </div>
+        <a class="btn btn-dark" href="#productos">Cotizar pedido</a>
+      </div>
+    </section>
+
+    <section class="section container stats-section" aria-label="Estadísticas del comercio">
+      <article><strong>+14</strong><span>años de experiencia</span></article>
+      <article><strong>+500</strong><span>cumpleaños y eventos</span></article>
+      <article><strong>+20.000</strong><span>unidades preparadas</span></article>
+      <article><strong>+1.000</strong><span>clientes satisfechos</span></article>
+    </section>
+
+    <section class="section container about-section" id="sobre-nosotros">
+      <div class="about-card">
+        <div>
+          <span class="kicker">Sobre nosotros</span>
+          <h2>Comida por mayor para cumpleaños, práctica y rendidora</h2>
+          <p>En <strong>Delicias de la tía</strong> nos especializamos en comida para cumpleaños y eventos: combos armados, paquetes por cantidad de personas y combos, paquetes por mayor y productos listos para tu evento. La idea es que puedas resolver la comida de forma simple, abundante y organizada.</p>
+          <p>Trabajamos con pedidos por mayor para familias, colegios, clubes y reuniones grandes. Coordinamos por WhatsApp la fecha, cantidades, retiro o envío, y te ayudamos a calcular qué conviene según tus invitados.</p>
+        </div>
+        <div class="about-mini">
+          <strong>🎉 Cumpleaños resueltos</strong>
+          <span>Elegís combos, panchos, hamburguesas, aderezos o extras y armás el pedido.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="promos">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Combos destacados</span>
+          <h2>Opciones ya pensadas para eventos</h2>
+          <p>Elegí un combo base según tus invitados y después agregá extras, bebidas y aderezos.</p>
+        </div>
+        <div class="featured-promos" id="featuredPromos"></div>
+      </div>
+    </section>
+
+    <section class="section container" id="productos">
+      <div class="section-head products-head">
+        <div>
+          <span class="kicker">Pedido online</span>
+          <h2>Armá tu pedido para cumpleaños o eventos</h2>
+          <p>Filtrá por tipo de producto, sumá cantidades y enviá una consulta clara para cotizar.</p>
+        </div>
+        <label class="search-box">
+          <span>Buscar</span>
+          <input id="searchInput" type="search" placeholder="Ej: combo, pancho, aderezo, bebida" autocomplete="off" maxlength="40">
+        </label>
+      </div>
+
+      <label class="category-select-wrap" for="categorySelect">
+        <span>Categoría</span>
+        <select id="categorySelect" aria-label="Seleccionar categoría de productos"></select>
+      </label>
+      <div class="products-grid" id="productsGrid" aria-live="polite"></div>
+    </section>
+
+    <section class="section section-dark" id="como-funciona">
+      <div class="container">
+        <div class="section-head light">
+          <span class="kicker">Simple y rápido</span>
+          <h2>¿Cómo funciona?</h2>
+        </div>
+        <div class="steps-grid">
+          <article><strong>1</strong><h3>Elegís</h3><p>Seleccionás combos, paquetes, panchos o extras.</p></article>
+          <article><strong>2</strong><h3>Armás carrito</h3><p>Sumás cantidades y revisás el total estimado.</p></article>
+          <article><strong>3</strong><h3>Enviás WhatsApp</h3><p>El mensaje sale ordenado con todo el pedido.</p></article>
+          <article><strong>4</strong><h3>Coordinás</h3><p>Definís fecha, cantidad final, retiro o entrega.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container gallery-section">
+      <div class="section-head">
+        <span class="kicker">Productos para eventos</span>
+      </div>
+      <div class="gallery-grid">
+        <img src="assets/img/galeria-hamburguesas.jpg" alt="Hamburguesas con papas" loading="lazy" decoding="async" data-fallback="🍔">
+        <img src="assets/img/galeria-pizza.jpg" alt="Pizza servida" loading="lazy" decoding="async" data-fallback="🍕">
+        <img src="assets/img/galeria-evento.jpg" alt="Mesa de evento" loading="lazy" decoding="async" data-fallback="🎉">
+        <img src="assets/img/galeria-empanadas.jpg" alt="Empanadas horneadas" loading="lazy" decoding="async" data-fallback="🥟">
+      </div>
+    </section>
+
+    <section class="section cta-final" id="contacto">
+      <div class="container cta-box">
+        <div>
+          <span class="kicker">¿Ya tenés fecha de cumpleaños o evento?</span>
+          <h2>Armá tu pedido y consultá precio por cantidad</h2>
+          <p>Contanos cuántos invitados son, qué productos querés y si preferís combos listos, panchos, hamburguesas o extras. Te respondemos por WhatsApp.</p>
+        </div>
+        <button class="btn btn-primary btn-xl" type="button" data-cart-open>📲 Ver pedido y consultar</button>
+      </div>
+    </section>
+  </main>
+
+  <button class="floating-cart" type="button" data-cart-open aria-label="Abrir carrito flotante">
+    🛒 <span data-cart-count>0</span>
+  </button>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-labelledby="cartTitle">
+    <div class="cart-panel" role="dialog" aria-modal="true">
+      <div class="cart-header">
+        <div>
+          <span class="kicker">Tu consulta</span>
+          <h2 id="cartTitle">Pedido online</h2>
+        </div>
+        <button class="icon-btn" type="button" data-cart-close aria-label="Cerrar carrito">×</button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <label class="cart-field">
+        <span>Nombre</span>
+        <input id="customerName" type="text" maxlength="40" placeholder="Tu nombre">
+      </label>
+      <label class="cart-field">
+        <span>Fecha del evento</span>
+        <input id="eventDate" type="date">
+      </label>
+      <label class="cart-field">
+        <span>Comentario</span>
+        <textarea id="orderNote" maxlength="180" placeholder="Ej: cumpleaños de 30 personas, quiero combo listo, panchos, aderezos, retiro por local..."></textarea>
+      </label>
+      <div class="cart-total">
+        <span>Total estimado</span>
+        <strong id="cartTotal">$0</strong>
+      </div>
+      <a class="btn btn-whatsapp block" id="sendWhatsapp" href="#" target="_blank" rel="noopener noreferrer">Consultar por WhatsApp</a>
+      <button class="btn btn-outline block" type="button" id="clearCart">Vaciar carrito</button>
+      <p class="cart-note">El total es estimado. Los descuentos por cantidad y la reserva se confirman por WhatsApp.</p>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p><strong>Delicias de la tía</strong><br>Pedidos y eventos por WhatsApp: 15 1111 1111</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
